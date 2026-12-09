@@ -88,7 +88,7 @@
   },
   "devDependencies": {
     "@cdcabrera/eslint-config-toolkit": "^1.1.0",
-    "changelog-light": "^4.0.2",
+    "changelog-light": "^4.0.3",
     "cspell": "^10.5.2",
     "eslint": "^10.15.0",
     "jest": "^30.5.2",
